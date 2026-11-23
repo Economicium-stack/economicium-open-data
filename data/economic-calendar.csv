@@ -1,14 +1,5 @@
 date,time_utc,title,country,impact
-2026-11-16,13:30,Canada CPI (Consumer Price Index),Canada,high
-2026-11-17,13:30,US Retail Sales,United States,high
-2026-11-17,14:15,US Industrial Production,United States,medium
-2026-11-17,15:00,US Business Inventories,United States,low
-2026-11-18,00:30,Australia Wage Price Index,Australia,medium
-2026-11-18,00:30,Australia GDP (National Accounts),Australia,high
-2026-11-18,13:30,US Housing Starts (New Residential Construction),United States,medium
-2026-11-19,00:30,Australia Labour Force (Employment),Australia,high
-2026-11-19,13:30,US Initial Jobless Claims,United States,high
-2026-11-19,23:30,Japan CPI (National),Japan,high
+2026-11-24,14:15,US Industrial Production,United States,medium
 2026-11-25,00:30,Australia CPI (Consumer Price Index),Australia,high
 2026-11-25,10:00,Spain: Economically Active Population Survey. Wage decile of the main job. Year 2025,Spain,high
 2026-11-25,13:30,US GDP (Gross Domestic Product),United States,high
