@@ -1,18 +1,7 @@
 date,time_utc,title,country,impact
-2026-11-24,14:15,US Industrial Production,United States,medium
-2026-11-25,00:30,Australia CPI (Consumer Price Index),Australia,high
-2026-11-25,10:00,Spain: Economically Active Population Survey. Wage decile of the main job. Year 2025,Spain,high
-2026-11-25,13:30,US GDP (Gross Domestic Product),United States,high
-2026-11-25,13:30,US PCE Inflation (Personal Income and Outlays),United States,high
-2026-11-25,13:30,US Initial Jobless Claims,United States,high
-2026-11-25,13:30,US Housing Starts (New Residential Construction),United States,medium
-2026-11-25,15:00,US New Home Sales,United States,medium
-2026-11-26,23:30,"Japan CPI (Tokyo, advance)",Japan,medium
-2026-11-27,08:00,Spain: Retail Trade Indices. October 2026,Spain,medium
-2026-11-27,08:00,Spain: Consumer Price Index. Avance. Noviembre 2026,Spain,high
-2026-11-27,09:00,Germany Unemployment (Federal Employment Agency),Germany,medium
 2026-11-30,13:30,Canada GDP,Canada,high
 2026-12-01,15:00,US JOLTS Job Openings,United States,medium
+2026-12-02,00:30,Australia GDP (National Accounts),Australia,high
 2026-12-03,13:30,US Initial Jobless Claims,United States,high
 2026-12-04,08:00,Spain: Industrial Production Index. October 2026,Spain,medium
 2026-12-04,13:30,US Nonfarm Payrolls (Employment Situation),United States,high
@@ -33,6 +22,8 @@ date,time_utc,title,country,impact
 2026-12-16,13:30,US Retail Sales,United States,high
 2026-12-16,14:15,US Industrial Production,United States,medium
 2026-12-16,15:00,US Business Inventories,United States,low
+2026-12-17,00:30,Australia Labour Force (Employment),Australia,high
+2026-12-17,00:30,Australia GDP (National Accounts),Australia,high
 2026-12-17,12:00,BoE Rate Decision (Bank Rate),United Kingdom,high
 2026-12-17,13:15,ECB Rate Decision,Euro Area,high
 2026-12-17,13:30,US Initial Jobless Claims,United States,high
@@ -51,25 +42,40 @@ date,time_utc,title,country,impact
 2026-12-30,08:00,Spain: Consumer Price Index. Avance. Diciembre 2026,Spain,high
 2026-12-31,13:30,US Initial Jobless Claims,United States,high
 2027-01-05,09:00,Germany Unemployment (Federal Employment Agency),Germany,medium
+2027-01-08,08:00,Spain: Industrial Production Index. November 2026,Spain,medium
 2027-01-08,13:30,Canada Labour Force Survey (Employment),Canada,high
+2027-01-14,08:00,Spain: Consumer Price Index. December 2026,Spain,high
+2027-01-14,08:00,Spain: Consumer Price Index. Annual averages. Year 2026,Spain,high
+2027-01-14,08:00,Spain: Harmonised Consumer Price Indexes. Annual averages. Year 2026,Spain,high
 2027-01-18,13:30,Canada CPI (Consumer Price Index),Canada,high
 2027-01-21,23:30,Japan CPI (National),Japan,high
 2027-01-27,14:45,BoC Rate Decision,Canada,high
 2027-01-27,19:00,FOMC Rate Decision,United States,high
+2027-01-28,08:00,Spain: Retail Trade Indices. December 2026,Spain,medium
 2027-01-28,23:30,"Japan CPI (Tokyo, advance)",Japan,medium
+2027-01-29,08:00,Spain: Consumer Price Index. Avance. Enero 2027,Spain,high
+2027-01-29,08:00,Spain: Quarterly Spanish National Accounts. Avance. Trimestre 4/2026,Spain,high
+2027-01-29,08:00,Spain: Economically Active Population Survey. Quarter 4/2026,Spain,high
 2027-01-29,13:30,Canada GDP,Canada,high
 2027-02-04,12:00,BoE Rate Decision (Bank Rate),United Kingdom,high
 2027-02-04,13:15,ECB Rate Decision,Euro Area,high
+2027-02-05,08:00,Spain: Industrial Production Index. December 2026,Spain,medium
 2027-02-05,13:30,Canada Labour Force Survey (Employment),Canada,high
 2027-02-09,03:30,RBA Rate Decision,Australia,high
 2027-02-10,01:00,RBNZ Rate Decision (OCR),New Zealand,high
+2027-02-12,08:00,Spain: Consumer Price Index. January 2027,Spain,high
 2027-02-14,23:50,Japan GDP (First Preliminary),Japan,high
 2027-02-16,13:30,Canada CPI (Consumer Price Index),Canada,high
 2027-02-18,23:30,Japan CPI (National),Japan,high
 2027-02-25,23:30,"Japan CPI (Tokyo, advance)",Japan,medium
+2027-02-26,08:00,Spain: Consumer Price Index. Avance. Febrero 2027,Spain,high
 2027-03-01,13:30,Canada GDP,Canada,high
 2027-03-03,14:45,BoC Rate Decision,Canada,high
+2027-03-05,08:00,Spain: Industrial Production Index. January 2027,Spain,medium
 2027-03-08,23:50,Japan GDP (Second Preliminary),Japan,medium
+2027-03-10,08:00,Spain: Retail Trade Indices. January 2027,Spain,medium
+2027-03-10,08:00,Spain: Retail Trade Indices. Weightings. Year 2026,Spain,medium
+2027-03-12,08:00,Spain: Consumer Price Index. February 2027,Spain,high
 2027-03-12,13:30,Canada Labour Force Survey (Employment),Canada,high
 2027-03-15,12:30,Canada CPI (Consumer Price Index),Canada,high
 2027-03-17,01:00,RBNZ Rate Decision (OCR),New Zealand,high
@@ -79,46 +85,95 @@ date,time_utc,title,country,impact
 2027-03-18,13:15,ECB Rate Decision,Euro Area,high
 2027-03-18,23:30,Japan CPI (National),Japan,high
 2027-03-23,03:30,RBA Rate Decision,Australia,high
+2027-03-24,08:00,Spain: Quarterly Spanish National Accounts. Quarter 4/2026,Spain,high
 2027-03-25,23:30,"Japan CPI (Tokyo, advance)",Japan,medium
+2027-03-30,07:00,Spain: Consumer Price Index. Avance. Marzo 2027,Spain,high
+2027-03-31,07:00,Spain: Retail Trade Indices. February 2027,Spain,medium
+2027-03-31,07:00,Spain: Retail Trade Indices. Weightings. Year 2026,Spain,medium
 2027-03-31,12:30,Canada GDP,Canada,high
+2027-04-09,07:00,Spain: Industrial Production Index. February 2027,Spain,medium
+2027-04-13,07:00,Spain: Consumer Price Index. March 2027,Spain,high
+2027-04-28,07:00,Spain: Retail Trade Indices. March 2027,Spain,medium
 2027-04-28,13:45,BoC Rate Decision,Canada,high
 2027-04-28,18:00,FOMC Rate Decision,United States,high
+2027-04-29,07:00,Spain: Consumer Price Index. Avance. Abril 2027,Spain,high
 2027-04-29,11:00,BoE Rate Decision (Bank Rate),United Kingdom,high
 2027-04-29,12:15,ECB Rate Decision,Euro Area,high
+2027-04-30,07:00,Spain: Quarterly Spanish National Accounts. Avance. Trimestre 1/2027,Spain,high
+2027-04-30,07:00,Spain: Economically Active Population Survey. Quarter 1/2027,Spain,high
 2027-05-04,04:30,RBA Rate Decision,Australia,high
 2027-05-05,02:00,RBNZ Rate Decision (OCR),New Zealand,high
+2027-05-07,07:00,Spain: Industrial Production Index. March 2027,Spain,medium
+2027-05-14,07:00,Spain: Consumer Price Index. April 2027,Spain,high
+2027-05-28,07:00,Spain: Retail Trade Indices. April 2027,Spain,medium
+2027-05-28,07:00,Spain: Consumer Price Index. Avance. Mayo 2027,Spain,high
 2027-06-02,13:45,BoC Rate Decision,Canada,high
+2027-06-03,07:00,Spain: Industrial Production Index. April 2027,Spain,medium
 2027-06-09,18:00,FOMC Rate Decision,United States,high
 2027-06-10,12:15,ECB Rate Decision,Euro Area,high
+2027-06-11,07:00,Spain: Consumer Price Index. May 2027,Spain,high
 2027-06-16,02:00,RBNZ Rate Decision (OCR),New Zealand,high
 2027-06-17,11:00,BoE Rate Decision (Bank Rate),United Kingdom,high
 2027-06-22,04:30,RBA Rate Decision,Australia,high
+2027-06-24,07:00,Spain: Quarterly Spanish National Accounts. Quarter 1/2027,Spain,high
 2027-06-24,07:30,SNB Policy Rate Decision,Switzerland,high
+2027-06-29,07:00,Spain: Retail Trade Indices. May 2027,Spain,medium
+2027-06-29,07:00,Spain: Consumer Price Index. Avance. Junio 2027,Spain,high
+2027-07-05,07:00,Spain: Industrial Production Index. May 2027,Spain,medium
+2027-07-14,07:00,Spain: Consumer Price Index. June 2027,Spain,high
 2027-07-21,13:45,BoC Rate Decision,Canada,high
 2027-07-22,12:15,ECB Rate Decision,Euro Area,high
+2027-07-28,07:00,Spain: Retail Trade Indices. June 2027,Spain,medium
 2027-07-28,18:00,FOMC Rate Decision,United States,high
 2027-07-29,11:00,BoE Rate Decision (Bank Rate),United Kingdom,high
+2027-07-30,07:00,Spain: Consumer Price Index. Avance. Julio 2027,Spain,high
+2027-07-30,07:00,Spain: Quarterly Spanish National Accounts. Avance. Trimestre 2/2027,Spain,high
+2027-07-30,07:00,Spain: Economically Active Population Survey. Quarter 2/2027,Spain,high
 2027-08-04,02:00,RBNZ Rate Decision (OCR),New Zealand,high
+2027-08-05,07:00,Spain: Industrial Production Index. June 2027,Spain,medium
 2027-08-10,04:30,RBA Rate Decision,Australia,high
+2027-08-13,07:00,Spain: Consumer Price Index. July 2027,Spain,high
+2027-08-27,07:00,Spain: Retail Trade Indices. July 2027,Spain,medium
+2027-08-30,07:00,Spain: Consumer Price Index. Avance. Agosto 2027,Spain,high
 2027-09-08,13:45,BoC Rate Decision,Canada,high
 2027-09-09,12:15,ECB Rate Decision,Euro Area,high
+2027-09-10,07:00,Spain: Industrial Production Index. July 2027,Spain,medium
+2027-09-14,07:00,Spain: Consumer Price Index. August 2027,Spain,high
 2027-09-15,02:00,RBNZ Rate Decision (OCR),New Zealand,high
 2027-09-15,18:00,FOMC Rate Decision,United States,high
 2027-09-16,11:00,BoE Rate Decision (Bank Rate),United Kingdom,high
 2027-09-23,07:30,SNB Policy Rate Decision,Switzerland,high
+2027-09-24,07:00,Spain: Quarterly Spanish National Accounts. Quarter 2/2027,Spain,high
 2027-09-28,04:30,RBA Rate Decision,Australia,high
+2027-09-29,07:00,Spain: Consumer Price Index. Avance. Septiembre 2027,Spain,high
+2027-09-30,07:00,Spain: Retail Trade Indices. August 2027,Spain,medium
+2027-10-05,07:00,Spain: Industrial Production Index. August 2027,Spain,medium
+2027-10-14,07:00,Spain: Consumer Price Index. September 2027,Spain,high
 2027-10-27,01:00,RBNZ Rate Decision (OCR),New Zealand,high
 2027-10-27,13:45,BoC Rate Decision,Canada,high
 2027-10-27,18:00,FOMC Rate Decision,United States,high
+2027-10-28,07:00,Spain: Retail Trade Indices. September 2027,Spain,medium
 2027-10-28,12:15,ECB Rate Decision,Euro Area,high
+2027-10-29,07:00,Spain: Consumer Price Index. Avance. Octubre 2027,Spain,high
+2027-10-29,07:00,Spain: Quarterly Spanish National Accounts. Avance. Trimestre 3/2027,Spain,high
+2027-10-29,07:00,Spain: Economically Active Population Survey. Quarter 3/2027,Spain,high
 2027-11-02,03:30,RBA Rate Decision,Australia,high
 2027-11-04,12:00,BoE Rate Decision (Bank Rate),United Kingdom,high
+2027-11-05,08:00,Spain: Industrial Production Index. September 2027,Spain,medium
+2027-11-12,08:00,Spain: Consumer Price Index. October 2027,Spain,high
 2027-11-17,19:00,FOMC Rate Decision,United States,high
+2027-11-29,08:00,Spain: Retail Trade Indices. October 2027,Spain,medium
+2027-11-29,08:00,Spain: Consumer Price Index. Avance. Noviembre 2027,Spain,high
+2027-12-03,08:00,Spain: Industrial Production Index. October 2027,Spain,medium
 2027-12-08,01:00,RBNZ Rate Decision (OCR),New Zealand,high
 2027-12-08,14:45,BoC Rate Decision,Canada,high
 2027-12-14,03:30,RBA Rate Decision,Australia,high
+2027-12-14,08:00,Spain: Consumer Price Index. November 2027,Spain,high
 2027-12-16,08:30,SNB Policy Rate Decision,Switzerland,high
 2027-12-16,12:00,BoE Rate Decision (Bank Rate),United Kingdom,high
 2027-12-16,13:15,ECB Rate Decision,Euro Area,high
+2027-12-23,08:00,Spain: Quarterly Spanish National Accounts. Quarter 3/2027,Spain,high
+2027-12-29,08:00,Spain: Retail Trade Indices. November 2027,Spain,medium
+2027-12-30,08:00,Spain: Consumer Price Index. Avance. Diciembre 2027,Spain,high
 2028-02-03,13:15,ECB Rate Decision,Euro Area,high
 2028-02-09,01:00,RBNZ Rate Decision (OCR),New Zealand,high
