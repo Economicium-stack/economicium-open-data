@@ -1,12 +1,14 @@
 date,time_utc,title,country,impact
-2026-12-01,10:00,Euro Area: HICP Flash Inflation,Euro Area,high
-2026-12-02,10:00,Euro Area: Building Permits,Euro Area,low
-2026-12-02,10:00,Euro Area: Unemployment,Euro Area,high
-2026-12-03,10:00,Euro Area: Producer Prices (PPI),Euro Area,medium
-2026-12-04,10:00,Euro Area: Retail Trade,Euro Area,medium
-2026-12-04,10:00,Euro Area: Producer Prices (PPI),Euro Area,medium
 2026-12-07,10:00,Euro Area: Services Production,Euro Area,low
 2026-12-15,10:00,Euro Area: Industrial Production,Euro Area,medium
 2026-12-16,10:00,Euro Area: International Trade in Goods,Euro Area,low
 2026-12-17,10:00,Euro Area: HICP Inflation,Euro Area,high
 2026-12-18,10:00,Euro Area: Construction Output,Euro Area,low
+2027-01-06,10:00,Euro Area: Building Permits,Euro Area,low
+2027-01-06,10:00,Euro Area: HICP Flash Inflation,Euro Area,high
+2027-01-07,10:00,Euro Area: Unemployment,Euro Area,high
+2027-01-07,10:00,Euro Area: Producer Prices (PPI),Euro Area,medium
+2027-01-08,10:00,Euro Area: Economic Sentiment,Euro Area,medium
+2027-01-08,10:00,Euro Area: Retail Trade,Euro Area,medium
+2027-01-08,10:00,Euro Area: Producer Prices (PPI),Euro Area,medium
+2027-01-11,10:00,Euro Area: Services Production,Euro Area,low
