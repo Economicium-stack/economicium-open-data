@@ -1,5 +1,4 @@
 date,time_utc,title,country,impact
-2026-12-07,10:00,Euro Area: Services Production,Euro Area,low
 2026-12-15,10:00,Euro Area: Industrial Production,Euro Area,medium
 2026-12-16,10:00,Euro Area: International Trade in Goods,Euro Area,low
 2026-12-17,10:00,Euro Area: HICP Inflation,Euro Area,high
@@ -12,3 +11,5 @@ date,time_utc,title,country,impact
 2027-01-08,10:00,Euro Area: Retail Trade,Euro Area,medium
 2027-01-08,10:00,Euro Area: Producer Prices (PPI),Euro Area,medium
 2027-01-11,10:00,Euro Area: Services Production,Euro Area,low
+2027-01-14,10:00,Euro Area: Industrial Production,Euro Area,medium
+2027-01-15,10:00,Euro Area: International Trade in Goods,Euro Area,low
